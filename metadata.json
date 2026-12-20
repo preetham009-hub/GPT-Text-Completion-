@@ -1,0 +1,6 @@
+{
+  "name": "GPT Text Completion Playground",
+  "description": "An educational web application for exploring how GPT-style language models generate text from prompts, featuring prompt comparison, token visualization, and beginner AI lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
